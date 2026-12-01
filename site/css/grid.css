@@ -1,0 +1,20 @@
+/* Two-column product tile grid */
+.ag{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 12px;margin-bottom:12px}
+.at{position:relative;height:580px;box-sizing:border-box;padding:53px 0 60px;background:#f5f5f7;overflow:hidden;text-align:center;color:#1d1d1f}
+.at-dark{background:#000;color:#f5f5f7}
+.at-copy{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;padding:0 24px}
+.at-bottom{display:flex;flex-direction:column;justify-content:flex-end}
+.at-head{margin:0;font-size:40px;line-height:44px;font-weight:600}
+.at-br{display:none}
+.at-logo{margin:4px 0 -5px;line-height:0}
+.at-logo img{display:inline-block;width:auto;height:auto;max-width:100%}
+.at-sub{margin:3px 0 0;max-width:442px;text-wrap:balance;font-size:21px;line-height:25px;font-weight:400;letter-spacing:.231px}
+.at-logo+.at-sub{margin-top:5px}
+.at-ctas{margin-top:12px;display:flex;justify-content:center;gap:14px}
+.at-btn{padding:8px 16px;font-size:14px;line-height:20px;letter-spacing:-.224px}
+.at-dark .ab-2{color:#2997ff;border-color:#2997ff}
+.at-dark .ab-2:hover{background:#2997ff;color:#fff}
+.at-img{position:absolute;inset:0;z-index:1;overflow:hidden}
+.at-img img{position:absolute;top:0;left:50%;height:100%;width:auto;max-width:none;transform:translateX(-50%)}
+@media(max-width:1068px){.at{height:490px;padding:44px 0 48px}.at-head{font-size:32px;line-height:36px;letter-spacing:.064px}.at-sub{font-size:19px;line-height:23px;margin-top:4px;letter-spacing:.228px}}
+@media(max-width:734px){.ag{grid-template-columns:1fr;padding:0}.at{height:500px;padding:39px 0 43px}.at-br{display:inline}.at-copy{padding:0 43px}}
