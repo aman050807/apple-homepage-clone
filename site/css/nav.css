@@ -1,0 +1,11 @@
+/* Global navigation, written by hand. */
+.an{height:44px;background:rgba(245,245,247,.8);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);position:relative;z-index:10}
+.an-in{max-width:1024px;margin:0 auto;padding:0 22px;height:44px}
+.an-list{list-style:none;margin:0 -8px;padding:0;height:44px;display:flex;justify-content:space-between;align-items:center}
+.an-list a{display:flex;align-items:center;height:44px;padding:0 8px;font-size:12px;line-height:1;letter-spacing:-.12px;color:rgba(0,0,0,.8);text-decoration:none;transition:color .3s}
+.an-list a:hover{color:#000}
+.an-list svg{display:block;fill:currentColor}
+.an-logo svg{width:14px;height:44px}
+.an-search svg,.an-bag svg{width:15px;height:44px}
+@media(max-width:1023px){.an-in{padding:0 16px}}
+@media(max-width:767px){.an-list li.an-opt{display:none}.an-list{justify-content:space-between}}

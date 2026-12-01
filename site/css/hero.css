@@ -1,0 +1,14 @@
+/* iPhone hero tile + shared buttons */
+.ah{position:relative;height:692px;margin-bottom:12px;background:#f5f5f7;overflow:hidden;text-align:center;color:#1d1d1f}
+.ah-copy{position:relative;z-index:2;padding-top:56px}
+.ah h2{margin:0;font-size:56px;line-height:60px;font-weight:600;letter-spacing:-.28px}
+.ah-sub{margin:6px 0 0;font-size:28px;line-height:32px;font-weight:400;letter-spacing:.196px}
+.ah-ctas{margin-top:17px;display:flex;justify-content:center;gap:17px}
+.ah-img{position:absolute;left:0;right:0;top:0;bottom:0;z-index:1;overflow:hidden}
+.ah-img img{position:absolute;top:0;left:50%;height:auto;width:auto;max-width:none;transform:translateX(-50%)}
+.ab{display:inline-block;padding:11px 21px;border-radius:980px;border:1px solid #0071e3;background:#0071e3;color:#fff;font-size:17px;line-height:20px;letter-spacing:-.374px;text-decoration:none;transition:background .2s}
+.ab:hover{background:#0077ed;border-color:#0077ed}
+.ab-2{background:transparent;color:#0066cc;border-color:#0066cc}
+.ab-2:hover{background:#0066cc;color:#fff;border-color:#0066cc}
+@media(max-width:1068px){.ah{height:560px}.ah h2{font-size:48px;line-height:52px}.ah-sub{font-size:24px;line-height:28px}}
+@media(max-width:734px){.ah{height:520px}.ah-copy{padding-top:40px}.ah h2{font-size:32px;line-height:36px}.ah-sub{font-size:21px;line-height:25px;padding:0 20px}.ah-ctas{gap:12px}.ab{font-size:17px}}
