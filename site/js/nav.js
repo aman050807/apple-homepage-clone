@@ -18,6 +18,7 @@
     triggers.forEach(function (t) { t.setAttribute('aria-expanded', t.getAttribute('data-menu') === name ? 'true' : 'false'); });
     nav.classList.add('is-open');
     fly.setAttribute('aria-hidden', 'false');
+    fly.style.top = (nav.offsetTop + 44) + 'px';
     fly.style.height = panels[name].offsetHeight + 'px';
     current = name;
     if (name === 'search') { var i = panels.search.querySelector('input'); setTimeout(function () { i.focus(); }, 60); }
@@ -65,4 +66,6 @@
   function closeMobile() { if (!mm.classList.contains('is-on')) return; mm.classList.remove('is-on'); mb.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; }
   mb.addEventListener('click', openMobile);
   mm.querySelector('.an-mclose').addEventListener('click', closeMobile);
+  var bar = document.querySelector('.ac');
+  if (bar) bar.querySelector('.ac-x').addEventListener('click', function () { bar.remove(); });
 })();
