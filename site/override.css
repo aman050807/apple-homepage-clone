@@ -1,5 +1,6 @@
-/* SF Pro is not redistributable here, so fall back to the system UI font (SF on macOS/iOS). */
-html,body,button,input,.typography-tile-headline,.typography-tile-subhead,.button,.ribbon,.footnote,*{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif}
+/* SF Pro webfonts (fonts.css), with the system UI font as fallback. */
+html,body,button,input,.typography-tile-headline,.typography-tile-subhead,.button,.ribbon,.footnote,*{font-family:"SF Pro Text","SF Pro Icons",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif}
+.ah h2,.ah-sub,.at-head,.at-sub,.ah-logo,.at-logo{font-family:"SF Pro Display","SF Pro Icons",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif}
 sup.footnote,sup.footnote-number{font-size:.6em;line-height:0;vertical-align:super}
 .ribbon-link.more::after{content:" \203A";font-size:1.1em}
 html,body{overflow-x:hidden}
